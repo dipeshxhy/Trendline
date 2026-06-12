@@ -13,25 +13,32 @@
   <header>
      <!-- Nav -->
    <nav>
-    <div class="box flex items-center justify-between h-10">
+    <div class="box w-screen flex items-center justify-between h-10">
       <div>
         <span class="circle inline-block -mr-1"></span>
         <span class="circle inline-block"></span>
       </div>
-      <div>
-        <ul class="flex items-center gap-8">
+      <div class="">
+        <ul class="hidden md:flex items-center gap-8">
           <li class="text-lg font-normal"><a href="">EN.<span class="text-zinc-400">RU</span></a></li>
           <li class="text-lg font-normal"><a href="">Country:Russia</a></li>
           <li class="text-lg font-normal"><a href="">Profile</a></li>
           <li class="text-lg font-normal"><a href="">Wishlist <span>(0)</span></a></li>
           <li class="text-lg font-normal"><a href="">Search</a></li>
         </ul>
+
+        <!-- hamburger -->
+         <button class="md:hidden flex flex-col gap-1">
+          <span class=" block w-6 h-0.5 bg-black "></span>
+          <span class=" block w-6 h-0.5 bg-black "></span>
+          <span class=" block w-6 h-0.5 bg-black"></span>
+         </button>
       </div>
     </div>
    </nav>
   <!-- end Nav -->
-   <div class="box h-10 py-10">
-    <ul class="flex items-center gap-20 h-full text-sm uppercase font-medium">
+   <div class="box md:h-10  py-10">
+    <ul class="flex h-full  gap-2 md:gap-20 text-[2vw]  md:text-[1.3vw] uppercase font-medium flex-wrap-reverse">
       <li class="">sun</li>
       <li>optical</li>
       <li>collection</li>
